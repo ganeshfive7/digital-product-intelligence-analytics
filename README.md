@@ -65,6 +65,6 @@ Developed an end-to-end analytics solution to convert raw digital product data i
 
 ---
 
-**Author:** Ganesh Karnan
+**Author:** Ganesh S
 
 **Focus:** Data Analytics | SQL | Power BI | Business Intelligence
